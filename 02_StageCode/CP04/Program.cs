@@ -1,0 +1,75 @@
+using System;
+using System.Collections.Generic;
+using System.Globalization;
+
+namespace StudentScoreReport
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
+            string studentName = "  Alex Smith  ";
+            int[] scores = { 75, 82, 68, 90, 79 };
+            ShowTitle();
+            Console.WriteLine($"Student: {studentName}");
+            Console.WriteLine("Scores:");
+            foreach (int score in scores)
+            {
+                Console.WriteLine(score);
+            }
+
+
+
+            Console.WriteLine(IsValidScore(80));
+            Console.WriteLine(IsValidScore(120));
+            int total = CalculateTotal(scores);
+            double average = CalculateAverage(scores);
+            Console.WriteLine($"Total: {total}");
+            Console.WriteLine($"Average: {average:F2}");
+            // TODO: Call additional methods here.
+        }
+
+        static void ShowTitle()
+        {
+            Console.WriteLine("========================");
+            Console.WriteLine("  STUDENT SCORE REPORT");
+            Console.WriteLine("========================");
+        }
+
+        static bool IsValidScore(int score)
+        {
+            if (score >= 0 && score <= 100)
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+            }
+        }
+
+        static int CalculateTotal(int[] scores)
+        {
+            int total = 0;
+            foreach (int score in scores)
+            {
+                total = total + score;
+            }
+            return total;
+        }
+
+        static double CalculateAverage(int[] scores)
+        {
+            if (scores.Length == 0)
+            {
+                return 0.0;
+            }
+            int total = CalculateTotal(scores);
+            double average = (double)total / scores.Length;
+            return average;
+        }
+
+        // TODO: Add additional methods here.
+    }
+}

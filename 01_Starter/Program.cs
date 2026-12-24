@@ -1,0 +1,36 @@
+using System;
+using System.Collections.Generic;
+using System.Globalization;
+
+namespace StudentScoreReport
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
+            string studentName = "  Alex Smith  ";
+            int[] scores = { 75, 82, 68, 90, 79 };
+            ShowTitle();
+            Console.WriteLine($"Student: {studentName}");
+            Console.WriteLine("Scores:");
+            foreach (int score in scores)
+            {
+                Console.WriteLine(score);
+            }
+
+
+
+            // TODO: Call additional methods here.
+        }
+
+        static void ShowTitle()
+        {
+            Console.WriteLine("========================");
+            Console.WriteLine("  STUDENT SCORE REPORT");
+            Console.WriteLine("========================");
+        }
+
+        // TODO: Add additional methods here.
+    }
+}

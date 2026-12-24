@@ -1,0 +1,12 @@
+========================
+  STUDENT SCORE REPORT
+========================
+Student:   Alex Smith  
+Scores:
+75
+82
+68
+90
+79
+True
+False

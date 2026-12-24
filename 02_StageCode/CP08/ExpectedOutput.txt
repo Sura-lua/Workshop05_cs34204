@@ -1,0 +1,22 @@
+========================
+  STUDENT SCORE REPORT
+========================
+Student:   Alex Smith  
+Scores:
+75
+82
+68
+90
+79
+True
+False
+Total: 394
+Average: 78.80
+Highest: 90
+Lowest: 68
+List Total: 210
+PASS
+FAIL
+PASS
+By Value: 80
+By Reference: 85
